@@ -4,7 +4,7 @@ import type { ElementType } from "react"
 
 import dynamic from "next/dynamic"
 import { motion } from "framer-motion"
-import { Github, FolderGit2, Star, Flame, ExternalLink, BookOpen } from "lucide-react"
+import { Github, FolderGit2, Star, Flame, ExternalLink, BookOpen, Code2 } from "lucide-react"
 
 // Import the local wrapper which guarantees a plain React function component.
 // Using dynamic() with ssr:false prevents SSR issues since react-github-calendar
@@ -22,6 +22,7 @@ const GitHubCalendar = dynamic(
 )
 
 const GITHUB_USERNAME = "Utkarshpandey0208"
+const LEETCODE_USERNAME = "UtkarshPandey47"
 
 // GitHub dark-theme green scale — matches github.com exactly
 const GITHUB_GREEN_THEME = {
@@ -128,16 +129,16 @@ export function GitHubSection() {
           ))}
         </motion.div>
 
-        {/* Contribution calendar + stats side column */}
-        <div className="grid lg:grid-cols-3 gap-6">
+        {/* Contribution calendar + LeetCode progress */}
+        <div className="space-y-6">
 
-          {/* react-github-calendar — col-span-2 */}
+          {/* react-github-calendar */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.25 }}
-            className="lg:col-span-2 glass rounded-2xl p-6 hover:border-violet-500/30 transition-all"
+            className="glass rounded-2xl p-6 hover:border-violet-500/30 transition-all"
           >
             <h5 className="text-sm font-semibold text-muted-foreground mb-5 flex items-center gap-2">
               <Github className="w-4 h-4 text-violet-400" />
@@ -189,34 +190,42 @@ export function GitHubSection() {
             </div>
           </motion.div>
 
-          {/* Right column: stats + languages */}
+          {/* LeetCode progress */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.35 }}
-            className="flex flex-col gap-4"
+            className="glass rounded-2xl p-4 border-amber-500/25 bg-gradient-to-br from-amber-500/8 via-background/10 to-violet-500/8 shadow-lg shadow-amber-500/10 hover:border-amber-400/40 transition-all"
           >
-            {/* GitHub readme stats — count_private for private commits */}
-            <div className="glass rounded-2xl p-4 flex-1 hover:border-violet-500/30 transition-all">
-              <h5 className="text-xs font-semibold text-muted-foreground mb-3">Profile Stats</h5>
-              <img
-                src={`https://github-readme-stats.vercel.app/api?username=${GITHUB_USERNAME}&show_icons=true&theme=transparent&title_color=8B5CF6&icon_color=3B82F6&text_color=94a3b8&border_color=2d1b69&hide_border=false&count_private=true&include_all_commits=true&hide=contribs`}
-                alt="GitHub Stats"
-                className="w-full h-auto rounded-lg"
-              />
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div>
+                <h5 className="text-sm font-semibold text-muted-foreground flex items-center gap-2">
+                  <Code2 className="w-4 h-4 text-amber-400" />
+                  LeetCode Progress
+                </h5>
+                <p className="mt-1 text-xs text-muted-foreground leading-relaxed">
+                  Live problem-solving stats and submission heatmap.
+                </p>
+              </div>
+              <motion.a
+                href={`https://leetcode.com/u/${LEETCODE_USERNAME}/`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View LeetCode profile"
+                className="w-8 h-8 rounded-full bg-background/60 border border-white/10 flex items-center justify-center text-muted-foreground hover:text-amber-300 hover:border-amber-400/40 transition-colors"
+                whileHover={{ scale: 1.06 }}
+                whileTap={{ scale: 0.94 }}
+              >
+                <ExternalLink className="w-4 h-4" />
+              </motion.a>
             </div>
 
-            {/* Top languages — Jupyter Notebook hidden (byte-size inflation) */}
-            <div className="glass rounded-2xl p-4 hover:border-violet-500/30 transition-all">
-              <h5 className="text-xs font-semibold text-muted-foreground mb-1">Top Languages</h5>
-              <p className="text-xs text-muted-foreground/60 mb-3 leading-snug">
-                Jupyter Notebook excluded — notebook file size inflates its share.
-              </p>
+            <div className="rounded-xl border border-amber-400/20 bg-background/45 p-2 overflow-hidden">
               <img
-                src={`https://github-readme-stats.vercel.app/api/top-langs/?username=${GITHUB_USERNAME}&layout=compact&theme=transparent&title_color=8B5CF6&text_color=94a3b8&border_color=2d1b69&hide_border=false&hide=jupyter%20notebook&langs_count=6`}
-                alt="Top Languages"
-                className="w-full h-auto rounded-lg"
+                src={`https://leetcard.jacoblin.cool/${LEETCODE_USERNAME}?theme=dark&font=Inter&ext=heatmap&border=0&radius=12`}
+                alt="LeetCode progress and submission graph"
+                className="w-full max-w-md mx-auto h-auto rounded-lg [filter:contrast(1.22)_saturate(1.7)_brightness(1.08)]"
               />
             </div>
           </motion.div>
