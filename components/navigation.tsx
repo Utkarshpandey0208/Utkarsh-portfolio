@@ -9,9 +9,9 @@ const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
-  { name: "Featured", href: "#featured-project" },
   { name: "Projects", href: "#projects" },
   { name: "Achievements", href: "#achievements" },
+  { name: "Certifications", href: "#certifications" },
   { name: "GitHub", href: "#github" },
   { name: "Contact", href: "#contact" },
 ]

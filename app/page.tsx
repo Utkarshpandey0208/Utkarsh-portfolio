@@ -3,9 +3,9 @@ import { HeroSection } from "@/components/hero-section"
 import { AboutSection } from "@/components/about-section"
 import { SkillsSection } from "@/components/skills-section"
 import { TechStackSection } from "@/components/tech-stack-section"
-import { FeaturedProjectSection } from "@/components/featured-project-section"
 import { ProjectsSection } from "@/components/projects-section"
 import { AchievementsSection } from "@/components/achievements-section"
+import { CertificationsSection } from "@/components/certifications-section"
 import { GitHubSection } from "@/components/github-section"
 import { AIToolsSection } from "@/components/ai-tools-section"
 import { LearningSection } from "@/components/learning-section"
@@ -20,9 +20,9 @@ export default function Home() {
       <AboutSection />
       <SkillsSection />
       <TechStackSection />
-      <FeaturedProjectSection />
       <ProjectsSection />
       <AchievementsSection />
+      <CertificationsSection />
       <GitHubSection />
       <AIToolsSection />
       <LearningSection />

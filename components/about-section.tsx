@@ -24,7 +24,7 @@ export function AboutSection() {
           <p className="text-sm font-medium tracking-wider uppercase mb-4 text-violet-400">
             About Me
           </p>
-          <h3 className="text-4xl md:text-5xl font-bold gradient-text">Who I Am</h3>
+          <h3 className="text-4xl md:text-5xl font-bold gradient-text"></h3>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">

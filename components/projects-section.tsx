@@ -28,6 +28,22 @@ const filters: Domain[] = ["All", "AI / ML", "Backend", "Data Analysis"]
 
 const projects: Project[] = [
   {
+    title: "SwiftPass",
+    subtitle: "Ambulance Detection & Smart Traffic Signal System",
+    domain: "AI / ML",
+    technologies: ["Python", "OpenCV", "TensorFlow", "Arduino"],
+    description:
+      "An intelligent traffic signal system that detects ambulances using computer vision and machine learning. It processes camera input to identify emergency vehicles, then signals an Arduino-controlled traffic module to prioritize their passage.",
+    architecture:
+      "Camera input → OpenCV image processing → ML ambulance detection → Alert signal → Arduino controller → Traffic light priority.",
+    github: "https://github.com/Utkarshpandey0208/",
+    demo: "#",
+    previewIcon: Car,
+    iconColor: "text-emerald-400",
+    gradientFrom: "from-emerald-500/20",
+    gradientTo: "to-cyan-600/5",
+  },
+  {
     title: "Movie Recommender System",
     subtitle: "Content-Based Recommendation Engine",
     domain: "AI / ML",
@@ -452,6 +468,7 @@ export function ProjectsSection() {
             </AnimatePresence>
           </motion.div>
         </div>
+        <div className="mt-5 flex items-center justify-center gap-2 text-sm text-muted-foreground"><span className="h-px w-8 bg-border" /><span className="md:hidden">Swipe right for more projects</span><span className="hidden md:inline">Slide right for more projects</span><ChevronRight className="h-4 w-4 text-violet-400" /></div>
       </div>
     </section>
   )
