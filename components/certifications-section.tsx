@@ -16,12 +16,12 @@ type Credential = {
 }
 
 const certifications: Credential[] = [
-  { title: "Cloud Computing", issuer: "NPTEL", kind: "Course Certification", description: "Completed the NPTEL course in Cloud Computing.", certificateUrl: "/certificates/Cloud_Computing.pdf" },
-  { title: "Programming in Java", issuer: "NPTEL", kind: "Course Certification", description: "Completed the NPTEL course in Programming in Java.", certificateUrl: "/certificates/Programming_in_java.pdf" },
+  { title: "Cloud Computing", issuer: "NPTEL", kind: "Course Certification", description: "Completed the NPTEL course in Cloud Computing.", certificateUrl: "/certificates/Cloud_Computing.png" },
+  { title: "Programming in Java", issuer: "NPTEL", kind: "Course Certification", description: "Completed the NPTEL course in Programming in Java.", certificateUrl: "/certificates/Programming_in_java.png" },
   { title: "Advanced Cybersecurity Concepts Bootcamp", issuer: "DSCI · TIMSCDR College", kind: "40-hour Bootcamp", description: "Completed a 40-hour bootcamp program covering advanced cybersecurity concepts at TIMSCDR College.", certificateUrl: "/certificates/Dsci%20Achievement%20Certificate%20Employment%20Express%20Mumbai%20Advanced%20Cyber%20Skill%20Centre.jpg" },
   { title: "NASA Space Apps Hackathon", issuer: "NASA Space Apps Challenge", kind: "Participation Certificate", description: "Participated in the NASA Space Apps Hackathon and developed a prototype addressing astronaut health monitoring.", project: "OrbitalPulse — an AI-powered astronaut health monitoring system prototype.", certificateUrl: "/certificates/Nasa_Space_Apps.png" },
   { title: "Synapse Technical Event", issuer: "College Technical Event", kind: "Runner-up Certificate", description: "Earned runner-up recognition at the college technical event.", project: "SwiftPass — an ambulance detection and smart traffic signal system.", certificateUrl: "/certificates/Synapse_Certificate.jpg" },
-  { title: "GenAI Hackathon", issuer: "Hackathon Participation", kind: "Participation Certificate", description: "Participated in a generative AI hackathon and built a crop pollination detection project.", project: "AI crop pollination detection project.", certificateUrl: "/certificates/Utkarsh_genAi_certificate.pdf" },
+  { title: "GenAI Hackathon", issuer: "Hackathon Participation", kind: "Participation Certificate", description: "Participated in a generative AI hackathon and built a crop pollination detection project.", project: "AI crop pollination detection project.", certificateUrl: "/certificates/Utkarsh_genAi_certificate.png" },
 ]
 
 function CertificateDocument({ credential }: { credential: Credential }) {
