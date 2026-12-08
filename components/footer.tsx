@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion"
 import { Github, Linkedin, Code2, Heart, ArrowUp } from "lucide-react"
-import { VisitorCount } from "@/components/visitor-count"
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/Utkarshpandey0208/", label: "GitHub" },
@@ -66,12 +65,9 @@ export function Footer() {
             Built with <Heart className="w-3.5 h-3.5 text-violet-400" /> by{" "}
             <span className="text-violet-400 font-medium">Utkarsh Pandey</span>
           </p>
-          <div className="mt-3 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <p className="text-xs text-muted-foreground/60">
-              &copy; {new Date().getFullYear()} · All rights reserved
-            </p>
-            <VisitorCount />
-          </div>
+          <p className="text-xs text-muted-foreground/60 mt-1">
+            &copy; {new Date().getFullYear()} · All rights reserved
+          </p>
         </motion.div>
       </div>
     </footer>
