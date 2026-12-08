@@ -27,10 +27,8 @@ export function VisitorCount() {
     async function loadCount() {
       try {
         const countedThisSession = window.sessionStorage.getItem(SESSION_KEY) === "true"
-        const namespace = window.location.hostname
         const params = new URLSearchParams({ readOnly: String(countedThisSession) })
-        const endpoint = `https://counterapi.com/api/${encodeURIComponent(namespace)}/view/portfolio-homepage?${params}`
-        const response = await fetch(endpoint, { cache: "no-store" })
+        const response = await fetch(`/api/visitors?${params}`, { cache: "no-store" })
 
         if (!response.ok) throw new Error("Counter request failed")
 
